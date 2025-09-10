@@ -1,0 +1,15 @@
+.footer {
+    background-color: black;
+    color: white;
+    padding: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 200px;
+    
+    &__logo {
+        text-decoration: none;
+        color: magenta;
+        font-size: 25px;
+    }
+}
